@@ -23,7 +23,7 @@ Plain Markdown. Portable between Claude, ChatGPT, and Copilot. Yours to edit, ve
 **Claude Code**
 
 ```bash
-git clone https://github.com/OWNER/REPO.git ~/.claude/skills/context-profile
+git clone https://github.com/aiffective-yhi/context-profile.git ~/.claude/skills/context-profile
 ```
 
 Or drop it into a single project instead of globally: clone to `.claude/skills/context-profile` inside the repo you want it in.

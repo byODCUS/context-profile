@@ -4,7 +4,7 @@ Fifteen minutes of reading before the session buys back more than fifteen minute
 
 The reason is not efficiency. It is that people are bad at describing what is already published about them and very good at correcting it. "Your site says you do brand, space and strategy — is that still the split?" gets a sharper answer in ten seconds than "what do you do?" gets in two minutes, because the second question makes someone compose and the first only makes them react.
 
-It also closes a gap the interview cannot. A measured comparison of this skill against a consultant-built profile found that roughly half of what the interview missed was not hiding in anyone's head — it was on the public web and in the company's own systems. Registry entries, published values, the positioning line, who the founders actually are. Asking harder questions never reaches any of it. Reading does.
+It also closes a gap the interview cannot. Much of what an interview misses is not hiding in anyone's head — it is on the public web and in the company's own systems. Registry entries, published values, the positioning line, who the founders actually are. Asking harder questions never reaches any of it. Reading does.
 
 ---
 

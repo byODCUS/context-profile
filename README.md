@@ -71,9 +71,9 @@ This is **one person describing themselves or their own company.** That has a ha
 
 For an individual, or a small company where the owner genuinely holds the whole picture, this gets you most of the way. For a larger organization it is a strong start and an honest one — the full picture is a different kind of exercise.
 
-## Credit
+## Built by
 
-Built by [AI-ffective](https://ai-ffective.ch). The document structure and the selective loading rule follow [Felix Schlenther / AI FIRST](https://ai-first.ai/insights/wie-du-ein-kontextprofil-fuer-ki-agenten-erstellst); the interviewing method, the quality bar, and the wiring guidance are ours.
+[AI-ffective](https://ai-ffective.ch) — we build and run the context layer that makes AI useful inside a company.
 
 ## License
 
